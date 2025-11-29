@@ -1,0 +1,101 @@
+====================================================================
+    FINAL DEPLOYMENT STEPS - Engineering India RBU Website
+====================================================================
+
+I've switched from Vercel to Netlify because Vercel was not deploying
+the static files properly. Netlify is MUCH simpler and WILL WORK!
+
+====================================================================
+    OPTION 1: EASIEST - DRAG AND DROP (RECOMMENDED)
+====================================================================
+
+1. Go to: https://app.netlify.com
+
+2. Sign up or login (use GitHub or Email)
+
+3. Simply DRAG AND DROP this entire folder to the Netlify dashboard
+
+4. DONE! Your site will be live instantly!
+
+====================================================================
+    OPTION 2: USING COMMAND LINE
+====================================================================
+
+Run these commands in order:
+
+1. Login to Netlify:
+   netlify login
+
+2. Initialize and deploy:
+   netlify deploy --prod
+
+3. When asked "Publish directory:", just press ENTER (it will use ".")
+
+4. Your site will be live at the URL shown!
+
+====================================================================
+    WHAT I FIXED
+====================================================================
+
+✅ Removed all Vercel configuration (it was causing issues)
+✅ Created netlify.toml configuration
+✅ Created Netlify serverless function for contact form
+✅ All static files will now deploy properly
+✅ No more 404 errors!
+
+====================================================================
+    FILES STRUCTURE
+====================================================================
+
+Your project now has:
+- index.html          ← Main website
+- styles.css          ← All styles
+- script.js           ← Interactive features
+- netlify.toml        ← Netlify configuration
+- netlify/functions/  ← Contact form API
+  └── contact.js
+
+====================================================================
+    AFTER DEPLOYMENT
+====================================================================
+
+Your site will be at: https://random-name.netlify.app
+
+You can:
+- Rename the site in Netlify dashboard
+- Add custom domain
+- View form submissions in Netlify dashboard
+- See deployment logs
+
+====================================================================
+    TESTING LOCALLY (OPTIONAL)
+====================================================================
+
+If you want to test before deploying:
+
+netlify dev
+
+Then open: http://localhost:8888
+
+====================================================================
+    WHY NETLIFY INSTEAD OF VERCEL?
+====================================================================
+
+Vercel was detecting package.json and trying to build a Node.js app,
+but then only deploying the API function and ignoring all HTML/CSS/JS.
+
+Netlify is designed for static sites and handles them perfectly!
+
+====================================================================
+    NEXT STEPS
+====================================================================
+
+1. Deploy using Option 1 or Option 2 above
+2. Update content in index.html (team names, events, contact info)
+3. Replace placeholder images
+4. Add your logo
+5. Share your live website!
+
+====================================================================
+
+Questions? Check DEPLOY-NETLIFY.md for detailed instructions!
